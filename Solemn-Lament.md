@@ -7,8 +7,8 @@
 
 ## Moveset
 *Solemn lament uses a bullet system. Bullets can be reloaded by using the weapons active ability or proccing a reload upon either using the innate skill or 5th parry*
-- *`The Living` is held in the right hand and causes sanity and stagger damage*
-- *`The Departed` is held in the left hand and causes extra void damage*
+- *`The Living` is held in the right hand and inflicts stagger damage and 1 Sinking Potency*
+- *`The Departed` is held in the left hand and inflicts extra void damage*
 
 *When spam firing with both bullets in the reserve the victim is stunned allowing for a long combo.*
 *When spam firing with only one bullet type remaining the impact is not great enough to cause any stuns.*
@@ -45,6 +45,6 @@
 ### Active Ability `Lament`
 - *Heals Sanity.*
 - *Increased attack speed for a short amount of time.*
-- *If active weapon is solemn lament, further increase attack speed and provide a 25% chance not to consume ammo.*
-- *If active weapon is NOT solemn lament, apply extra stagger, sanity and void damage on hit.*
+- *If active weapon is solemn lament, further increase attack speed and provide a 25% chance not to consume ammo. Also inflict 1 Sinking Count per hit.*
+- *If active weapon is NOT solemn lament, apply extra stagger, and void damage on hit. Also inflict 2 Sinking Potency.*
 ![image](https://github.com/user-attachments/assets/f29561a9-1a4d-4bea-b4d4-e256d111db11)

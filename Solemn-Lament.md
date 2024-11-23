@@ -1,6 +1,7 @@
-# Equipment Tier: `BETA`
+# ![waw](https://github.com/user-attachments/assets/cb0998c0-625d-4285-8b10-2c0279011470) Solemn Lament
 
 # Weapon
+
 
 ## Combat Style: `Fast, Staggering, Crowd Control`
 *Solemn Lament has a fast attack pattern, allowing quick elimination of several low health entities or depleting a victims sanity and stagger bar*
@@ -28,6 +29,7 @@
 
 ### Innate Skill `Burst`
 *Burst deals significantly increased damage at a short range. Bursting all remaining bullets for an increased stagger, sanity and void damage burst*
+*Additionally inflict sinking potency based on half of the users living and sinking count based on half of the users departed*
 *If the target is staggered or killed then reload half of the magazine.*
 
 ### Guard
